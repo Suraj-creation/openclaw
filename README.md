@@ -10,6 +10,10 @@
 > This is [Suraj Kumar’s GitHub fork](https://github.com/Suraj-creation/openclaw). The source project and original contributors are credited in the documentation below.
 
 <p align="center">
+  <img src="docs/readme/project-art.webp" alt="Original crustacean switchboard illustration for the OpenClaw fork" width="220">
+</p>
+
+<p align="center">
   <strong>EXFOLIATE! EXFOLIATE!</strong>
 </p>
 
