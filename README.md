@@ -1,3 +1,23 @@
+<p align="center">
+  <img src="docs/readme/project-mark.svg" alt="OpenClaw project mark" width="112">
+</p>
+
+<h1 align="center">OpenClaw</h1>
+
+<p align="center"><strong>Run a personal assistant across your own devices and communication channels.</strong></p>
+
+This repository is Suraj Kumar’s GitHub fork of OpenClaw. The original project, release instructions, documentation, and branding are maintained upstream.
+
+## Upstream project
+
+Use [OpenClaw’s documentation](https://docs.openclaw.ai/) for setup and [the upstream repository](https://github.com/openclaw/openclaw) for releases, issues, and contributions.
+
+## Credits
+
+Fork maintained by [Suraj Kumar](https://github.com/Suraj-creation). The [OpenClaw upstream project](https://github.com/openclaw/openclaw) and its contributors retain original project credit.
+
+---
+
 # 🦞 OpenClaw — Personal AI Assistant
 
 <p align="center">
